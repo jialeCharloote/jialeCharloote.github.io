@@ -45,7 +45,8 @@ social: True
       I am exploring data engineering, forward-deployed engineering, and applied AI roles
       across the San Francisco Bay Area and Los Angeles. I value technical depth, ownership,
       mentorship, and close collaboration with the people who use what I build. Economic
-      consulting is my domain foundation; I am interested in applying that experience across industries.
+      consulting is my domain foundation; I am especially interested in legal technology and AI tools
+      for complex professional workflows, while remaining open to other industries.
     </p>
   </div>
   <div>
@@ -81,4 +82,3 @@ can reinforce each other.
   Public portfolio materials use personal, public, or synthetic examples only. I do not publish employer,
   client, litigation, confidential, or internal work material.
 </p>
-

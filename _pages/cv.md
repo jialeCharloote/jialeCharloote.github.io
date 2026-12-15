@@ -10,4 +10,3 @@ toc:
 ---
 
 <!-- The CV body is rendered by the `cv` layout using _data/cv.yml -->
-
