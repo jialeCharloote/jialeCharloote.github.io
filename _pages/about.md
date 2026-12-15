@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Charlotte | Economics, data systems, and applied AI.
+subtitle: Charlotte | Data engineering, applied AI, and economic reasoning.
 
 profile:
   align: right
@@ -17,11 +17,11 @@ social: True
 <section class="home-hero">
   <p class="eyebrow">Jiale Zhou 周嘉乐 / Charlotte</p>
   <p class="home-lede">
-    Hi, I am Jiale Zhou, and I also go by Charlotte. I am an economist who builds and
-    evaluates AI systems for high-stakes work, where a confident wrong answer is expensive.
-    I build research agents and LLM tools, and I care about the evals that decide whether they
-    are good enough to trust. My background is economics and causal inference, so I came to AI
-    already trained to distrust my own numbers.
+    Hi, I am Jiale Zhou, and I also go by Charlotte. I build data pipelines and AI tools
+    that help people work through complex information with clear evidence and reliable outputs.
+    My work brings together Databricks and PySpark data engineering, full-stack LLM applications,
+    and economic consulting. I like turning a difficult analytical question into a workflow
+    people can use, inspect, and improve.
   </p>
   <div class="homepage-actions">
     <a href="/projects/">Selected projects</a>
@@ -42,28 +42,31 @@ social: True
   <div>
     <span>Direction</span>
     <p>
-      I am looking for data science, AI engineering, and applied-AI roles, including legal
-      and other high-stakes domains where economic reasoning and careful evaluation actually
-      change the answer.
+      I am exploring data engineering, forward-deployed engineering, and applied AI roles
+      across the San Francisco Bay Area and Los Angeles. I value technical depth, ownership,
+      mentorship, and close collaboration with the people who use what I build. Economic
+      consulting is my domain foundation; I am interested in applying that experience across industries.
     </p>
   </div>
   <div>
     <span>At Work</span>
     <p>
-      I am an economic consulting associate at Charles River Associates, and I also work on
-      the firm's internal AI platform team. The platform encodes our economists' methodologies
-      as structured prompts and verification workflows that constrain an LLM document-review
-      product &mdash; I write methodology prompts, contribute to the platform's UX, debug from
-      real user issues, and build human-vs-AI comparison datasets to localize model errors.
-      I also built the eval tooling that scores AI-generated citation drafts against a
-      ground-truth key.
+      I am an Associate in Antitrust Economics at Charles River Associates and contribute to
+      the firm's internal AI platform. I design Databricks and PySpark workflows for merger
+      analysis, including ingestion, transformation, validation, and data-quality diagnostics.
+      My AI work includes an in-app documentation and Q&amp;A feature, agent reliability improvements,
+      and a Python/Streamlit citation-audit tool with deterministic checks and ground-truth evaluation.
+      I also write technical guides and help non-technical users work with these tools.
     </p>
   </div>
   <div>
     <span>Builder Mode</span>
     <p>
-      I like small MVPs, research agents, clean evaluation loops, and tools that turn messy
-      information into useful decisions without hiding the evidence.
+      My personal projects include <a href="/projects/tingxie-local-dictation/">Tingxie</a>,
+      a local Chinese/English dictation app for macOS; <a href="https://github.com/jialeCharloote/finbot">FinBot</a>,
+      a financial sentiment model with a Flask API; and a personal AI workspace with agent routing,
+      retrieval, and human-approval gates. I use these projects to explore the full path from
+      data and evaluation to a useful application.
     </p>
   </div>
 </section>
@@ -78,3 +81,4 @@ can reinforce each other.
   Public portfolio materials use personal, public, or synthetic examples only. I do not publish employer,
   client, litigation, confidential, or internal work material.
 </p>
+
