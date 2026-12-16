@@ -2,69 +2,34 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: Applied AI systems, public-data research, and economic analysis projects.
+description: From data and evaluation to tools people can use.
 nav: true
 nav_order: 3
-horizontal: true
-display_categories:
-  - applied-ai
-  - work
 ---
 
 <div class="project-page-intro">
-  <p>
-    Selected projects across applied AI, economic analysis, public-data research, and practical
-    workflow automation. New AI portfolio pages are written from public, personal, or synthetic examples.
-  </p>
+  <p>I build across the data-to-product workflow: collecting and validating inputs, testing model behavior, and designing useful interfaces. Start with a working app, a published report, or the source code below.</p>
 </div>
 
-<!-- pages/projects.md -->
 <div class="projects">
-{% if site.enable_project_categories and page.display_categories %}
-  <!-- Display categorized projects -->
-  {% for category in page.display_categories %}
-  <a id="{{ category }}" href=".#{{ category }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <!-- Generate cards for each project -->
-  {% if page.horizontal %}
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
+{% assign categories = "applied-ai,work,concepts" | split: "," %}
+{% for category in categories %}
+  {% case category %}
+    {% when "applied-ai" %}
+      <h2 class="category" id="applied-ai">Built projects</h2>
+      <p class="category-description">Personal applications, open-source adaptations, and collaborative ML work.</p>
+    {% when "work" %}
+      <h2 class="category" id="work">Research &amp; analysis</h2>
+      <p class="category-description">Academic projects in geospatial data, financial text, and economic research.</p>
+    {% when "concepts" %}
+      <h2 class="category" id="concepts">Design explorations</h2>
+      <p class="category-description">Proposed workflows for public or synthetic data. These are design notes, not implemented demos.</p>
+  {% endcase %}
+  {% assign sorted_projects = site.projects | where: "category", category | sort: "importance" %}
+  <div class="row row-cols-1 row-cols-md-2">
     {% for project in sorted_projects %}
       {% include projects_horizontal.liquid %}
     {% endfor %}
-    </div>
   </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-  {% endfor %}
-
-{% else %}
-
-{% assign sorted_projects = site.projects | sort: "importance" %}
-
-{% if page.horizontal %}
-
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      {% include projects_horizontal.liquid %}
-    {% endfor %}
-    </div>
-  </div>
-  {% else %}
-  <div class="row row-cols-1 row-cols-md-3">
-    {% for project in sorted_projects %}
-      {% include projects.liquid %}
-    {% endfor %}
-  </div>
-  {% endif %}
-{% endif %}
+{% endfor %}
 </div>

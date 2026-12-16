@@ -2,8 +2,10 @@
 layout: page
 title: "Charlotte Orbit"
 description: "A local-first assistant control plane that routes personal, career, wellness, market, and operations requests through specialized agents with approval gates."
-importance: 2
+importance: 4
 category: applied-ai
+status: "Personal workflow system"
+stack: "Python · SQLite · agent routing"
 github: https://github.com/jialeCharloote/charlotte-orbit
 related_publications: false
 ---

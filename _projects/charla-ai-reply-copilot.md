@@ -2,8 +2,10 @@
 layout: page
 title: "Charla — AI Reply Copilot"
 description: "A macOS copilot that reads your current iMessage/Slack conversation and drafts replies in your voice — local-first, bilingual, human-confirmed."
-importance: 3
+importance: 5
 category: applied-ai
+status: "Working CLI prototype"
+stack: "macOS · LLM APIs · bilingual drafting"
 github: https://github.com/jialeCharloote/ai_reply_copilot
 related_publications: false
 ---

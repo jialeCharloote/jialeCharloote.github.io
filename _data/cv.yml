@@ -68,7 +68,7 @@
   contents:
     - title: Associate, Antitrust Economics
       institution: Charles River Associates
-      year: Jul 2025 - Present
+      year: Jun 2025 - Present
       description:
         - Design Databricks ETL and validation pipelines using PySpark, Spark SQL, Delta Tables, and Azure to support merger analysis; develop diagnostics for data quality, consistency, and output verification
         - Contribute to the firm's internal AI platform, including an in-app documentation center and AI Q&A feature across React/TypeScript UI, backend proxy, and build-time document bundling with prompt caching
@@ -99,6 +99,14 @@
       linkitems:
         - linkname: GitHub
           link: https://github.com/jialeCharloote/tingxie
+    - title: AI Daily — Bilingual Research Briefing
+      year: 2026
+      description:
+        - Adapted the open-source AI-Daily workflow with Chinese AI sources, more precise relevance filtering, per-source caps, and retained exclusion statuses
+        - Published source-linked English/Chinese briefs and a dated archive on GitHub Pages
+      linkitems:
+        - linkname: Project
+          link: /projects/ai-daily-report/
     - title: Charlotte Orbit
       year: 2026
       description:

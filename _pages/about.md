@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Charlotte | Data engineering, applied AI, and economic reasoning.
+subtitle: Charlotte | Data systems, applied AI, and economic reasoning.
 
 profile:
   align: right
@@ -32,43 +32,26 @@ social: True
 
 <section class="identity-grid">
   <div>
+    <span>At work</span>
+    <p>At Charles River Associates, I work in antitrust economics and contribute to internal AI tools. My work includes Databricks/PySpark data pipelines, data-quality diagnostics, document Q&amp;A, and citation auditing.</p>
+  </div>
+  <div>
     <span>Background</span>
-    <p>
-      M.A. in Computational Social Science (Economics) from the University of Chicago,
-      currently pursuing an M.S. in Computer Science at Georgia Tech (OMSCS), with earlier
-      training in Applied Economics at The Chinese University of Hong Kong, Shenzhen.
-    </p>
+    <p>I hold an M.A. in Computational Social Science (Economics) from the University of Chicago and am pursuing Georgia Tech's M.S. in Computer Science (OMSCS). My earlier training is in Applied Economics at CUHK, Shenzhen.</p>
   </div>
   <div>
-    <span>Direction</span>
-    <p>
-      I am exploring data engineering, forward-deployed engineering, and applied AI roles
-      across the San Francisco Bay Area and Los Angeles. I value technical depth, ownership,
-      mentorship, and close collaboration with the people who use what I build. Economic
-      consulting is my domain foundation; I am especially interested in legal technology and AI tools
-      for complex professional workflows, while remaining open to other industries.
-    </p>
+    <span>Based in SF Bay Area</span>
+    <p>I am exploring data engineering, applied AI, data science, and forward-deployed engineering roles in the Bay Area and Los Angeles. I am especially interested in legal technology and tools for complex professional work.</p>
   </div>
-  <div>
-    <span>At Work</span>
-    <p>
-      I am an Associate in Antitrust Economics at Charles River Associates and contribute to
-      the firm's internal AI platform. I design Databricks and PySpark workflows for merger
-      analysis, including ingestion, transformation, validation, and data-quality diagnostics.
-      My AI work includes an in-app documentation and Q&amp;A feature, agent reliability improvements,
-      and a Python/Streamlit citation-audit tool with deterministic checks and ground-truth evaluation.
-      I also write technical guides and help non-technical users work with these tools.
-    </p>
-  </div>
-  <div>
-    <span>Builder Mode</span>
-    <p>
-      My personal projects include <a href="/projects/tingxie-local-dictation/">Tingxie</a>,
-      a local Chinese/English dictation app for macOS; <a href="https://github.com/jialeCharloote/finbot">FinBot</a>,
-      a financial sentiment model with a Flask API; and a personal AI workspace with agent routing,
-      retrieval, and human-approval gates. I use these projects to explore the full path from
-      data and evaluation to a useful application.
-    </p>
+</section>
+
+<section class="home-selected">
+  <h2>Selected projects</h2>
+  <p>Working applications and research workflows, with code and outputs you can inspect.</p>
+  <div class="home-project-grid">
+    <a href="/projects/tingxie-local-dictation/"><span>On-device AI</span><h3>Tingxie</h3><p>Chinese/English voice dictation for macOS, from speech models to an everyday application.</p><strong>Watch the demo &rarr;</strong></a>
+    <a href="/projects/ai-daily-report/"><span>Data &amp; publishing</span><h3>AI Daily</h3><p>An open-source briefing adaptation with bilingual reports, inspectable filtering, and a public archive.</p><strong>Explore the workflow &rarr;</strong></a>
+    <a href="/projects/finbot/"><span>Machine learning</span><h3>FinBot</h3><p>Financial-news sentiment modeling, LoRA fine-tuning, evaluation, and a Flask application.</p><strong>View the ML project &rarr;</strong></a>
   </div>
 </section>
 

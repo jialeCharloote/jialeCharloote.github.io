@@ -218,6 +218,9 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
+  - _projects/byform.png
+  - _projects/bymonth.png
+  - _projects/byweekday.png
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md

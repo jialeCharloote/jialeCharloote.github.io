@@ -3,11 +3,12 @@ layout: page
 title: "Economic Litigation Research Agent"
 description: "A research agent that turns public filings, company disclosures, news, and market data into a cited analytical memo."
 importance: 4
-category: applied-ai
+category: concepts
+status: "Design exploration"
 related_publications: false
 ---
 
-<p><span class="status-badge status-badge--blueprint">Public-safe blueprint</span></p>
+<p><span class="status-badge status-badge--blueprint">Design exploration</span></p>
 
 _Updated: 2026-06-14_
 
@@ -21,7 +22,7 @@ Research workflows lose time when analysts jump between filings, news, market da
 
 The agent builds a public-source evidence ledger, separates facts from interpretation, and drafts a memo with citations, caveats, and open questions.
 
-## What The Demo Shows
+## Proposed Workflow
 
 - Pick a public company or public legal/regulatory topic.
 - Collect public sources and add them to the evidence ledger.
@@ -36,7 +37,7 @@ The agent builds a public-source evidence ledger, separates facts from interpret
 - Memo generator with thesis, facts, risks, and open questions.
 - Human review gate before publishing or relying on findings.
 
-## Safety And Evals
+## Proposed Evaluation
 
 - Check every factual claim for a source link or source note.
 - Score source freshness and source type quality.

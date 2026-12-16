@@ -4,6 +4,8 @@ title: "听写 Tingxie — Local Voice Dictation"
 description: "Offline zh/en voice dictation for macOS. Hold a key, speak, and the text lands in whatever app you're in. Nothing leaves the machine."
 importance: 1
 category: applied-ai
+status: "Built macOS app"
+stack: "Python · SenseVoice · local inference"
 github: https://github.com/jialeCharloote/tingxie
 related_publications: false
 ---
@@ -12,7 +14,7 @@ related_publications: false
 
 _Updated: 2026-07_
 
-I talk in a mix of Chinese and English, and every dictation tool I tried made me pick one. Whisper Flow is good but it ships my voice to someone else's server, and I didn't want my notes and messages going through a cloud API. So I built my own. Hold the fn key, speak, let go, and the text is pasted into whatever app has focus. Nothing ever leaves my laptop.
+I talk in a mix of Chinese and English, and every dictation tool I tried made me pick one. I wanted a workflow that kept my notes and messages on-device, so I built my own. Hold the fn key, speak, let go, and the text is pasted into whatever app has focus. Nothing ever leaves my laptop.
 
 ## See It Run
 
