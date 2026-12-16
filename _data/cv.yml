@@ -4,7 +4,7 @@
     - name: Name
       value: Jiale Zhou (Charlotte)
     - name: Focus
-      value: Building and evaluating AI systems for high-stakes work; causal inference, LLM evals, and human-in-the-loop tools
+      value: Data engineering and applied AI grounded in economic consulting; Databricks pipelines, full-stack LLM applications, and reliable analytical workflows
     - name: Email
       value: jialezhou66@gmail.com
     - name: Links
@@ -14,46 +14,47 @@
         - name: LinkedIn
           link: https://www.linkedin.com/in/jiale-charlotte-zhou
 
-- title: AI / Data Science Focus
+- title: Data Engineering / Applied AI Focus
   type: list
   contents:
-    - Economist who builds and evaluates AI systems for high-stakes work. I build the research agents and LLM tools, and design the evals that check whether they are good enough to trust.
-    - Full-stack and data across Python, TypeScript/React, SQL, and PySpark/Databricks. Hands-on with LLM evaluation (F1/BLEU/BERTScore), RAG, PEFT/LoRA fine-tuning, causal inference (DML/DiD), and prompt-cost work.
-    - Open to data science, AI engineering, AI product, and legal or applied-AI roles in the San Francisco Bay Area.
+    - Economic consulting associate building data pipelines and AI tools, with experience translating analytical requirements into workflows for non-technical users.
+    - Hands-on with Databricks, PySpark, SQL, Delta Tables, and Azure, alongside React/TypeScript applications, Python tools, LLM APIs, retrieval, and evaluation.
+    - Exploring data engineering, forward-deployed engineering, and applied AI opportunities in the San Francisco Bay Area and Los Angeles, with technical depth, ownership, and mentorship.
 
 - title: Technical Skills
   type: nested_list
   contents:
-    - title: AI and Machine Learning
+    - title: Data Engineering
       items:
-        - LLM evaluation & evals design, context engineering, LLM workflows, PEFT/LoRA fine-tuning, RAG, NLP
-        - Random Forests, boosting methods, convolutional neural networks, Double ML, DiD, RD
-    - title: Data and Engineering
+        - Databricks, PySpark, Spark SQL, Delta Tables, Azure Storage, Unity Catalog
+        - Multi-source ingestion, ETL, data validation, quality diagnostics, reconciliation, and lineage checks
+    - title: Applied AI and Software
       items:
-        - Python, pandas, NumPy, SciPy, Flask, REST APIs, web scraping, GitHub
-        - AWS, Google Earth Engine, PySpark, large-scale data processing, visualization
+        - Python, SQL, TypeScript, React, Express, Flask, Streamlit, SQLite, Git/GitHub
+        - LLM APIs, prompt caching, RAG, ground-truth evaluation, PEFT/LoRA fine-tuning, and human-in-the-loop workflows
     - title: Economics and Analytics
       items:
-        - Causal inference, competition economics, market design, quantitative finance, microeconomics, macroeconomics
-        - Stata, R, MATLAB, ArcGIS, GeoDa, Excel, PowerPoint
+        - Competition economics, causal inference, Double Machine Learning, difference-in-differences, and reproducible research
+        - Python, Stata, R, and technical communication; English and Mandarin
 
 - title: Education
   type: time_table
   contents:
     - title: M.S., Computer Science (OMSCS)
       institution: Georgia Institute of Technology
-      year: 2026 - Present
+      year: Jan 2026 - Present
       description:
+        - In progress, online
         - "Coursework: Database Systems Concepts & Design"
     - title: M.A., Computational Social Science (Economics)
       institution: University of Chicago
-      year: 2022 - 2025
+      year: Jun 2025
       description:
         - GPA 3.82/4.0
         - Relevant coursework in machine learning for economists, large-scale computing, causal inference, quantitative finance, deep learning and generative AI, market design, and competition policy
-    - title: B.B.A., Applied Economics
+    - title: Bachelor's degree, Applied Economics
       institution: The Chinese University of Hong Kong, Shenzhen
-      year: 2018 - 2023
+      year: Jun 2023
       description:
         - GPA 3.7/4.0, Top 10%
     - title: Exchange Program
@@ -65,37 +66,52 @@
 - title: Selected Experience
   type: time_table
   contents:
-    - title: Economic Consulting Associate — Internal AI Platform Team
+    - title: Associate, Antitrust Economics
       institution: Charles River Associates
-      year: 2025 - Present
+      year: Jun 2025 - Present
       description:
-        - Full-stack contributor to the firm's internal LLM agent platform (React/TypeScript, Express, Dockerized Claude agent runtime); shipped 6 merged PRs across ~22K lines and 147 files in ~4 months on a ~25-person codebase
-        - Built an in-app documentation center with an AI Q&A widget (UI, backend proxy, build pipeline), and cut per-query LLM cost and latency with prompt caching and deterministic cache hits
-        - Hardened the agent's file-read tooling with output caps and OOM short-circuits and strengthened long-session context compaction, eliminating a class of agent crashes on large datasets
-        - Led the platform-wide Claude Opus 4.8 model rollout (38 files) with workflow-to-model version pinning for reproducibility; authored the team's AI-assisted coding best-practices guide, adopted as standard; trusted reviewer on 11+ merged PRs spanning the agent subagent architecture and cross-session concurrency guards
-        - Built an internal footnote automation & audit tool (Python CLI + Streamlit) with FTS5/BM25 evidence retrieval, 25+ deterministic checks, and an eval harness scoring auto-generated drafts against a ground-truth key
-        - Engineered ETL and validation pipelines on Databricks (PySpark, Delta Tables, Azure) for hundreds of GB of case data supporting a major merger review, alongside quantitative antitrust analysis under litigation-grade scrutiny
+        - Design Databricks ETL and validation pipelines using PySpark, Spark SQL, Delta Tables, and Azure to support merger analysis; develop diagnostics for data quality, consistency, and output verification
+        - Contribute to the firm's internal AI platform, including an in-app documentation center and AI Q&A feature across React/TypeScript UI, backend proxy, and build-time document bundling with prompt caching
+        - Improve agent reliability through bounded file-reading outputs, memory safeguards, context compaction, and unit tests; pin validated workflows to model versions for reproducibility
+        - Build Python/Streamlit tooling for evidence retrieval and citation auditing, combining deterministic checks, ground-truth evaluation, and human review
+        - Write technical guides, support internal user Q&A, and review changes with engineering; translate economic analysis into client-ready deliverables
     - title: Research Assistant
       institution: Booth School of Business, University of Chicago
-      year: 2023 - 2024
+      year: Dec 2023 - May 2024
       description:
         - Collected, verified, and cleaned gas flaring and asset transaction data for oil companies operating in Africa
         - Conducted robustness analysis in Stata and drafted methodology and supplementary analysis notes
     - title: Consultant Intern
       institution: Regional Development Strategies, Shenzhen
-      year: 2023
+      year: Jul - Aug 2023
       description:
         - Designed and analyzed surveys on university discipline setting, talent flow, and funding use
         - Researched higher education funding approval processes and produced comparative analysis reports
 
-- title: Selected AI / Data Science Projects
+- title: Selected Engineering / Data Projects
   type: time_table
   contents:
+    - title: Tingxie — Local Voice Dictation for macOS
+      year: 2026
+      description:
+        - Built and open-sourced a local Chinese/English dictation app; compared speech models for quality and latency and packaged a signed macOS application
+        - Implemented transcript previews, per-app behavior, and a two-stage paste workflow that cancels on user input
+      linkitems:
+        - linkname: GitHub
+          link: https://github.com/jialeCharloote/tingxie
+    - title: AI Daily — Bilingual Research Briefing
+      year: 2026
+      description:
+        - Adapted the open-source AI-Daily workflow with Chinese AI sources, more precise relevance filtering, per-source caps, and retained exclusion statuses
+        - Published source-linked English/Chinese briefs and a dated archive on GitHub Pages
+      linkitems:
+        - linkname: Project
+          link: /projects/ai-daily-report/
     - title: Charlotte Orbit
       year: 2026
       description:
-        - Built a local-first AI assistant control plane for messages, market research, wellness, career planning, and approval-gated operations
-        - Implemented agent routing, SQLite-backed task tracking, source-backed memo generation, Slack/Discord signal scoring, and human approval gates
+        - Built a personal AI workspace with agent routing, SQLite task tracking, citation requirements, and human approval gates
+        - Iterated on retrieval and agent behavior by reviewing failure transcripts and evaluation examples
     - title: Financial Sentiment Analysis Bot (FinBot)
       year: 2025
       description:

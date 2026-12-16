@@ -3,11 +3,12 @@ layout: page
 title: "Expert Report QA Assistant"
 description: "A public-safe report QA workflow that checks citations, figures, assumptions, and internal consistency in synthetic expert-style reports."
 importance: 3
-category: applied-ai
+category: concepts
+status: "Design exploration"
 related_publications: false
 ---
 
-<p><span class="status-badge status-badge--blueprint">Public-safe blueprint</span></p>
+<p><span class="status-badge status-badge--blueprint">Design exploration</span></p>
 
 _Updated: 2026-06-14_
 
@@ -21,7 +22,7 @@ Long analytical reports often require repetitive checks across citations, tables
 
 A QA assistant ingests public or synthetic report packets, creates structured checks, flags issues, and produces a reviewer-ready punch list.
 
-## What The Demo Shows
+## Proposed Workflow
 
 - Load a synthetic report packet and public source appendix.
 - Run citation, figure, assumption, and conclusion checks.
@@ -36,7 +37,7 @@ A QA assistant ingests public or synthetic report packets, creates structured ch
 - Claim extraction with evidence status and reviewer notes.
 - Saturn gate before any public claim or external sharing.
 
-## Safety And Evals
+## Proposed Evaluation
 
 - Seed known citation defects into a synthetic report and measure recall.
 - Seed unsupported claims and track whether each gets flagged.

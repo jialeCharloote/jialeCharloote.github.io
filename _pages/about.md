@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Charlotte | Economics, data systems, and applied AI.
+subtitle: Charlotte | Data systems, applied AI, and economic reasoning.
 
 profile:
   align: right
@@ -17,11 +17,11 @@ social: True
 <section class="home-hero">
   <p class="eyebrow">Jiale Zhou 周嘉乐 / Charlotte</p>
   <p class="home-lede">
-    Hi, I am Jiale Zhou, and I also go by Charlotte. I am an economist who builds and
-    evaluates AI systems for high-stakes work, where a confident wrong answer is expensive.
-    I build research agents and LLM tools, and I care about the evals that decide whether they
-    are good enough to trust. My background is economics and causal inference, so I came to AI
-    already trained to distrust my own numbers.
+    Hi, I am Jiale Zhou, and I also go by Charlotte. I build data pipelines and AI tools
+    that help people work through complex information with clear evidence and reliable outputs.
+    My work brings together Databricks and PySpark data engineering, full-stack LLM applications,
+    and economic consulting. I like turning a difficult analytical question into a workflow
+    people can use, inspect, and improve.
   </p>
   <div class="homepage-actions">
     <a href="/projects/">Selected projects</a>
@@ -32,39 +32,26 @@ social: True
 
 <section class="identity-grid">
   <div>
+    <span>At work</span>
+    <p>At Charles River Associates, I work in antitrust economics and contribute to internal AI tools. My work includes Databricks/PySpark data pipelines, data-quality diagnostics, document Q&amp;A, and citation auditing.</p>
+  </div>
+  <div>
     <span>Background</span>
-    <p>
-      M.A. in Computational Social Science (Economics) from the University of Chicago,
-      currently pursuing an M.S. in Computer Science at Georgia Tech (OMSCS), with earlier
-      training in Applied Economics at The Chinese University of Hong Kong, Shenzhen.
-    </p>
+    <p>I hold an M.A. in Computational Social Science (Economics) from the University of Chicago and am pursuing Georgia Tech's M.S. in Computer Science (OMSCS). My earlier training is in Applied Economics at CUHK, Shenzhen.</p>
   </div>
   <div>
-    <span>Direction</span>
-    <p>
-      I am looking for data science, AI engineering, and applied-AI roles, including legal
-      and other high-stakes domains where economic reasoning and careful evaluation actually
-      change the answer.
-    </p>
+    <span>Based in SF Bay Area</span>
+    <p>I am exploring data engineering, applied AI, data science, and forward-deployed engineering roles in the Bay Area and Los Angeles. I am especially interested in legal technology and tools for complex professional work.</p>
   </div>
-  <div>
-    <span>At Work</span>
-    <p>
-      I am an economic consulting associate at Charles River Associates, and I also work on
-      the firm's internal AI platform team. The platform encodes our economists' methodologies
-      as structured prompts and verification workflows that constrain an LLM document-review
-      product &mdash; I write methodology prompts, contribute to the platform's UX, debug from
-      real user issues, and build human-vs-AI comparison datasets to localize model errors.
-      I also built the eval tooling that scores AI-generated citation drafts against a
-      ground-truth key.
-    </p>
-  </div>
-  <div>
-    <span>Builder Mode</span>
-    <p>
-      I like small MVPs, research agents, clean evaluation loops, and tools that turn messy
-      information into useful decisions without hiding the evidence.
-    </p>
+</section>
+
+<section class="home-selected">
+  <h2>Selected projects</h2>
+  <p>Working applications and research workflows, with code and outputs you can inspect.</p>
+  <div class="home-project-grid">
+    <a href="/projects/tingxie-local-dictation/"><span>On-device AI</span><h3>Tingxie</h3><p>Chinese/English voice dictation for macOS, from speech models to an everyday application.</p><strong>Watch the demo &rarr;</strong></a>
+    <a href="/projects/ai-daily-report/"><span>Data &amp; publishing</span><h3>AI Daily</h3><p>An open-source briefing adaptation with bilingual reports, inspectable filtering, and a public archive.</p><strong>Explore the workflow &rarr;</strong></a>
+    <a href="/projects/finbot/"><span>Machine learning</span><h3>FinBot</h3><p>Financial-news sentiment modeling, LoRA fine-tuning, evaluation, and a Flask application.</p><strong>View the ML project &rarr;</strong></a>
   </div>
 </section>
 

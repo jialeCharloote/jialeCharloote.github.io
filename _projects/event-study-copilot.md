@@ -3,11 +3,12 @@ layout: page
 title: "Event Study Copilot"
 description: "A public-data copilot for framing event windows, pulling market data, and drafting caveated event-study notes."
 importance: 5
-category: applied-ai
+category: concepts
+status: "Design exploration"
 related_publications: false
 ---
 
-<p><span class="status-badge status-badge--blueprint">Public-safe blueprint</span></p>
+<p><span class="status-badge status-badge--blueprint">Design exploration</span></p>
 
 _Updated: 2026-06-14_
 
@@ -21,7 +22,7 @@ Event analysis requires careful window selection, benchmark choice, data validat
 
 The copilot guides event framing, validates public price data, computes basic windows, and produces charts plus caveated draft notes.
 
-## What The Demo Shows
+## Proposed Workflow
 
 - Select a public event and define pre/post windows.
 - Load public price data and run validation checks.
@@ -36,7 +37,7 @@ The copilot guides event framing, validates public price data, computes basic wi
 - Chart and caveat generation.
 - Human review gate before using outputs in any decision.
 
-## Safety And Evals
+## Proposed Evaluation
 
 - Test missing-date and stale-price handling.
 - Compare calculations against a small hand-checked fixture.

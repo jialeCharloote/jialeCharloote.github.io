@@ -1346,6 +1346,7 @@ ninja-keys::part(ninja-input-wrapper) {
 }
 
 html[data-theme="dark"] {
+  --global-text-color-light: var(--charlotte-muted);
   --charlotte-canvas: #171a1b;
   --charlotte-surface: #202526;
   --charlotte-ink: #eef1ef;
@@ -1562,6 +1563,7 @@ h4,
 }
 
 .projects h2.category {
+  text-align: left;
   margin-top: 1.8rem;
   padding-bottom: 0.35rem;
   border-bottom: 1px solid var(--charlotte-line);
@@ -1604,7 +1606,7 @@ h4,
   line-height: 1.32;
 }
 
-.projects .card-text {
+.projects .card .card-body .card-text {
   color: var(--charlotte-muted);
   font-size: 0.92rem;
   line-height: 1.55;
@@ -1734,3 +1736,122 @@ h4,
   }
 }
 // End Charlotte portfolio customizations
+
+// Project evidence, explicit build status, and accessible standalone links.
+.home-selected {
+  clear: both;
+  margin: 2.5rem 0;
+}
+.home-project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+.home-project-grid > a {
+  display: block;
+  padding: 1.2rem;
+  border: 1px solid var(--charlotte-line);
+  border-top: 3px solid var(--charlotte-teal);
+  border-radius: 8px;
+  background: var(--charlotte-surface);
+  color: var(--charlotte-ink);
+  text-decoration: none;
+}
+.home-project-grid > a:nth-child(2) {
+  border-top-color: var(--charlotte-clay);
+}
+.home-project-grid > a:nth-child(3) {
+  border-top-color: var(--charlotte-indigo);
+}
+.home-project-grid span,
+.project-kind {
+  color: var(--charlotte-teal);
+  font-size: 0.78rem;
+  font-weight: 650;
+  letter-spacing: 0.025em;
+}
+.home-project-grid h3 {
+  margin: 0.5rem 0;
+}
+.home-project-grid p,
+.category-description,
+.project-stack {
+  color: var(--charlotte-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.home-project-grid strong {
+  color: var(--charlotte-teal);
+  font-size: 0.85rem;
+}
+.home-project-grid > a:hover,
+.portfolio-project:hover {
+  border-color: var(--charlotte-teal);
+}
+.home-project-grid a:focus-visible,
+.project-links a:focus-visible,
+.card-title a:focus-visible {
+  outline: 3px solid var(--charlotte-teal);
+  outline-offset: 4px;
+}
+.projects .portfolio-project .card-body {
+  display: flex;
+  flex-direction: column;
+  padding: 1.35rem;
+}
+.projects .portfolio-project .card-title a {
+  color: var(--charlotte-ink);
+}
+.projects .portfolio-project .card-img-top {
+  max-height: 160px;
+}
+.project-kind {
+  margin-bottom: 0.6rem;
+}
+.project-stack {
+  font-size: 0.78rem;
+}
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin-top: auto;
+  padding-top: 0.6rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.project-workflow {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: workflow;
+}
+.project-workflow li {
+  padding: 1rem;
+  border: 1px solid var(--charlotte-line);
+  border-radius: 6px;
+  background: var(--charlotte-surface);
+  counter-increment: workflow;
+}
+.project-workflow strong::before {
+  content: counter(workflow) ". ";
+  color: var(--charlotte-teal);
+}
+.project-workflow span {
+  display: block;
+  margin-top: 0.4rem;
+  color: var(--charlotte-muted);
+  font-size: 0.9rem;
+}
+@media (max-width: 767px) {
+  .home-project-grid,
+  .project-workflow {
+    grid-template-columns: 1fr;
+  }
+}
+
+.homepage-actions + h2 {
+  margin-top: 1.8rem;
+}
