@@ -125,11 +125,11 @@
       description:
         - Applied Double Machine Learning with Difference-in-Differences to estimate the causal impact of cartel participation on firm R&D
         - Used Random Forests and boosting methods to control for high-dimensional firm heterogeneity and selection bias using DOJ, USPTO, and Compustat data
-    - title: Mining Detection in Ghana
+    - title: Satellite-Based Mining Detection in Eastern Congo
       year: 2024
       description:
-        - Processed large-scale Google Earth and Landsat data with AWS and PySpark for feature engineering, visualization, and prediction
-        - Applied Random Forests and CNNs to geospatial features and satellite imagery for mining activity detection
+        - Trained models, analyzed performance, and created visualizations in a collaborative Landsat mining-detection project using AWS and PySpark
+        - Compared logistic regression, random forest, and neural network models; the random forest achieved 87.4% test accuracy under the project's 1 km mine-proximity labeling scheme
       linkitems:
         - linkname: GitHub
           link: https://github.com/jialeCharloote/Mining-Mine

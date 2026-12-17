@@ -45,7 +45,7 @@ The upstream project provides the core collection and briefing workflow, includi
 
 ## What you can inspect
 
-The public report includes language switching, source links, edition timestamps, and source-availability notes. Historical editions are available in the archive. As checked on December 15, 2026, the latest published edition is **October 29, 2026**; it reports that the X.com fetch failed. The archive is a working output of the project, not a claim of uninterrupted daily operation.
+The public report includes language switching, source links, edition timestamps, and source-availability notes. Historical editions are available in the archive. Check the report masthead for the current edition date and its coverage notes for unavailable sources. The archive is a working output of the project, not a claim of uninterrupted daily operation.
 
 A useful next evaluation would label retained and excluded posts, measure relevance precision and recall, and track successful collection by source. The status fields make that evaluation possible; no measured quality improvement is claimed here.
 
