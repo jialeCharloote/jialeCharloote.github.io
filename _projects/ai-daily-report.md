@@ -32,6 +32,17 @@ Building on [jazzleg66/AI-Daily](https://github.com/jazzleg66/AI-Daily), I exten
 - **Balanced selection.** Added per-account caps so a prolific source cannot dominate a briefing, and separated market posts from the AI section.
 - **Operational clarity.** Added a fail-fast dependency check for the social-feed collector and dual-timezone issue timestamps in the report template.
 
+## Research and editorial approach
+
+The aim is to make a short reading list useful without overstating what its sources establish.
+I prioritize primary announcements, link each item to its source, and distinguish company claims
+from interpretation. A video title is a reading lead, not evidence that its claims have been verified.
+Missing sources are disclosed rather than treated as a quiet news day.
+
+The briefing is AI-assisted and adapted from an open-source workflow. My contribution focuses
+on source selection, transparent filtering, and a readable bilingual report. It is a research
+communication project, not independently reported investment research.
+
 ## How it works
 
 <ol class="project-workflow">
@@ -42,6 +53,18 @@ Building on [jazzleg66/AI-Daily](https://github.com/jazzleg66/AI-Daily), I exten
 </ol>
 
 The upstream project provides the core collection and briefing workflow, including publication-date checks and bilingual templates. My contribution focuses on source coverage, filtering, inspection, and the published reading experience.
+
+## Publishing reliability
+
+The publisher checks source freshness and records collection status before composing an edition.
+If the editorial model is unavailable, a clearly labeled **source-list edition** keeps dated
+original titles and links available without generating summaries. It excludes failed or stale
+feeds, caps repeated sources, preserves earlier reports, and never replaces an edited issue
+with a fallback. Publication is marked successful only after both the homepage and dated archive
+are verified online.
+
+The schedule currently runs on my Mac at 08:23 Pacific time and requires the machine to be awake
+and connected. This is a local scheduled workflow, not an always-on hosted service.
 
 ## What you can inspect
 

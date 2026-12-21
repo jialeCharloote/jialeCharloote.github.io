@@ -7,11 +7,11 @@ first_name: Jiale
 last_name: Zhou
 email: jialezhou66@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Jiale Zhou (Charlotte). Data engineering and applied AI grounded in economic consulting: Databricks, PySpark, full-stack LLM tools, and reliable analytical workflows.
+  Jiale Zhou (Charlotte). Economic research, analytical writing, and applied AI: expert-report contributions, Databricks data workflows, AI evaluation, and source-linked research briefings.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: data-engineering, applied-ai, databricks, pyspark, forward-deployed-engineering, economics, llm, portfolio
+keywords: economic-research, analytical-writing, applied-ai, ai-product, data-engineering, databricks, economics, llm, portfolio
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: :) # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 

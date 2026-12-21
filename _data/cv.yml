@@ -4,7 +4,7 @@
     - name: Name
       value: Jiale Zhou (Charlotte)
     - name: Focus
-      value: Data engineering and applied AI grounded in economic consulting; Databricks pipelines, full-stack LLM applications, and reliable analytical workflows
+      value: Economic research, analytical writing, and applied AI; expert-report contributions, Databricks data workflows, and evidence-based evaluation
     - name: Email
       value: jialezhou66@gmail.com
     - name: Links
@@ -14,12 +14,12 @@
         - name: LinkedIn
           link: https://www.linkedin.com/in/jiale-charlotte-zhou
 
-- title: Data Engineering / Applied AI Focus
+- title: Research, Writing & Applied AI
   type: list
   contents:
-    - Economic consulting associate building data pipelines and AI tools, with experience translating analytical requirements into workflows for non-technical users.
+    - Economic consulting associate combining quantitative analysis, expert-report writing, and hands-on AI development.
     - Hands-on with Databricks, PySpark, SQL, Delta Tables, and Azure, alongside React/TypeScript applications, Python tools, LLM APIs, retrieval, and evaluation.
-    - Exploring data engineering, forward-deployed engineering, and applied AI opportunities in the San Francisco Bay Area and Los Angeles, with technical depth, ownership, and mentorship.
+    - Interested in research, AI product, and applied AI opportunities with ownership, technical depth, and mentorship.
 
 - title: Technical Skills
   type: nested_list
@@ -35,7 +35,7 @@
     - title: Economics and Analytics
       items:
         - Competition economics, causal inference, Double Machine Learning, difference-in-differences, and reproducible research
-        - Python, Stata, R, and technical communication; English and Mandarin
+        - Expert-report drafting, methodology and results writing, source verification, and technical communication; Python, Stata, R; English and Mandarin
 
 - title: Education
   type: time_table
@@ -70,6 +70,7 @@
       institution: Charles River Associates
       year: Jun 2025 - Present
       description:
+        - Draft methodology and results sections of expert reports, translating quantitative findings into clear written explanations; prepare initial drafts for senior review and revision
         - Design Databricks ETL and validation pipelines using PySpark, Spark SQL, Delta Tables, and Azure to support merger analysis; develop diagnostics for data quality, consistency, and output verification
         - Contribute to the firm's internal AI platform, including an in-app documentation center and AI Q&A feature across React/TypeScript UI, backend proxy, and build-time document bundling with prompt caching
         - Improve agent reliability through bounded file-reading outputs, memory safeguards, context compaction, and unit tests; pin validated workflows to model versions for reproducibility
@@ -88,7 +89,7 @@
         - Designed and analyzed surveys on university discipline setting, talent flow, and funding use
         - Researched higher education funding approval processes and produced comparative analysis reports
 
-- title: Selected Engineering / Data Projects
+- title: Selected Research & AI Projects
   type: time_table
   contents:
     - title: Tingxie — Local Voice Dictation for macOS
