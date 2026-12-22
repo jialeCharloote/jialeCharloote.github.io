@@ -21,7 +21,7 @@ subtitle: Charlotte | Analysis, research, communication, and applied AI.
   </div>
   <figure class="intro-portrait">
     <div class="portrait-frame">
-      <img src="{{ '/assets/img/charlotte-linkedin.jpg' | relative_url }}" alt="Charlotte Zhou" width="600" height="600" fetchpriority="high">
+      <img src="https://jialecharloote.github.io/assets/img/charlotte-linkedin.jpg" alt="Charlotte Zhou" width="600" height="600" fetchpriority="high">
     </div>
     <figcaption>Based in the SF Bay Area</figcaption>
   </figure>
