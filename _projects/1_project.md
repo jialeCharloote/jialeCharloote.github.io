@@ -3,7 +3,7 @@ layout: page
 title: Mining Mines
 description: "Training and evaluating models to detect mining activity from satellite-derived features in Eastern Congo."
 importance: 11
-category: research
+category: work
 status: "Collaborative research prototype"
 stack: "Landsat · PySpark · random forests · geospatial ML"
 github: https://github.com/jialeCharloote/Mining-Mine

@@ -1,12 +1,12 @@
 ---
 layout: page
 title: "AI Daily — Bilingual Research Briefing"
-description: "An open-source adaptation that turns AI news and social feeds into source-linked English and Chinese briefs, with a published archive."
+description: "An open-source adaptation combining source selection, bilingual communication, and automated cloud publishing."
 importance: 2
 category: applied-ai
 status: "Open-source adaptation · published archive"
-stack: "Python · RSS / Atom · filtering · HTML / CSS"
-github: https://github.com/jialeCharloote/AI-Daily/tree/feat/chinese-sources
+stack: "Python · RSS / Atom · OpenAI API · GitHub Actions · GitHub Pages"
+github: https://github.com/jialeCharloote/ai-daily-page
 demo: https://jialecharloote.github.io/ai-daily-page/
 demo_label: Read a report
 related_publications: false
@@ -15,7 +15,7 @@ related_publications: false
 <div class="homepage-actions">
   <a href="https://jialecharloote.github.io/ai-daily-page/">Read the published report</a>
   <a href="https://jialecharloote.github.io/ai-daily-page/archive/">Browse the archive</a>
-  <a href="https://github.com/jialeCharloote/AI-Daily/tree/feat/chinese-sources">View my source changes</a>
+  <a href="https://github.com/jialeCharloote/ai-daily-page/tree/main/automation">View the publishing workflow</a>
 </div>
 
 ## The problem
@@ -24,7 +24,7 @@ Following AI research across company blogs, newsletters, YouTube, and social fee
 
 ## My contribution
 
-Building on [jazzleg66/AI-Daily](https://github.com/jazzleg66/AI-Daily), I extended the source collection and filtering logic and published a separate [report archive](https://github.com/jialeCharloote/ai-daily-page). My changes are in the `feat/chinese-sources` branch:
+Building on [jazzleg66/AI-Daily](https://github.com/jazzleg66/AI-Daily), I extended the source collection and filtering logic and published a separate [report archive](https://github.com/jialeCharloote/ai-daily-page). My earlier collection changes are in the [`feat/chinese-sources` branch](https://github.com/jialeCharloote/AI-Daily/tree/feat/chinese-sources); the current cloud publisher lives in the separate report repository:
 
 - **Broader source coverage.** Added Chinese AI labs and research-focused sources, with Chinese keyword support and an allowlist for official lab accounts.
 - **More precise filtering.** Replaced short-acronym substring matching with word-boundary rules so a term such as “AI” does not match an unrelated word containing the same letters.
@@ -40,13 +40,12 @@ from interpretation. A video title is a reading lead, not evidence that its clai
 Missing sources are disclosed rather than treated as a quiet news day.
 
 The briefing is AI-assisted and adapted from an open-source workflow. My contribution focuses
-on source selection, transparent filtering, and a readable bilingual report. It is a research
-communication project, not independently reported investment research.
+on source selection, transparent filtering, and a readable bilingual report. It brings together research communication, software development, and the practical work of maintaining a published product.
 
 ## How it works
 
 <ol class="project-workflow">
-  <li><strong>Collect</strong><span>Gather source material from RSS/Atom feeds, YouTube, and configured social accounts.</span></li>
+  <li><strong>Collect</strong><span>Gather dated source material from public news feeds and YouTube RSS. Social-feed collection is part of the earlier adaptation; X is not configured in the current cloud edition.</span></li>
   <li><strong>Validate &amp; filter</strong><span>Apply publication-date windows, relevance rules, source limits, and explicit inclusion statuses.</span></li>
   <li><strong>Compose</strong><span>Use the AI-assisted workflow to prepare English and Chinese summaries with links back to the source material.</span></li>
   <li><strong>Publish &amp; archive</strong><span>Render a static HTML edition and retain dated reports on GitHub Pages.</span></li>
@@ -56,15 +55,15 @@ The upstream project provides the core collection and briefing workflow, includi
 
 ## Publishing reliability
 
-The publisher checks source freshness and records collection status before composing an edition.
-If the editorial model is unavailable, a clearly labeled **source-list edition** keeps dated
-original titles and links available without generating summaries. It excludes failed or stale
-feeds, caps repeated sources, preserves earlier reports, and never replaces an edited issue
-with a fallback. Publication is marked successful only after both the homepage and dated archive
-are verified online.
+The current publisher runs in GitHub Actions at 08:23 Pacific time, with no local computer
+required. It checks source dates and collection status, prepares structured bilingual briefs,
+and generates separate illustrations for the Spotlight and YouTube sections using a rotating
+style library. Completed work is cached so ordinary reruns do not repeat successful model calls.
 
-The schedule currently runs on my Mac at 08:23 Pacific time and requires the machine to be awake
-and connected. This is a local scheduled workflow, not an always-on hosted service.
+After deployment, the workflow verifies the live homepage, dated archive, and both image files.
+If generation fails, the last successful edition stays online and the run reports a failure.
+Source coverage remains visible in each report; GitHub scheduling can be delayed, so the
+masthead and run history show actual publication times.
 
 ## What you can inspect
 

@@ -4,7 +4,7 @@
     - name: Name
       value: Jiale Zhou (Charlotte)
     - name: Focus
-      value: Economic research, analytical writing, and applied AI; expert-report contributions, Databricks data workflows, and evidence-based evaluation
+      value: Economic research, data science, communication, and applied AI; quantitative analysis, clear explanations, and useful tools
     - name: Email
       value: jialezhou66@gmail.com
     - name: Links
@@ -14,12 +14,12 @@
         - name: LinkedIn
           link: https://www.linkedin.com/in/jiale-charlotte-zhou
 
-- title: Research, Writing & Applied AI
+- title: Research, Data & Applied AI
   type: list
   contents:
-    - Economic consulting associate combining quantitative analysis, expert-report writing, and hands-on AI development.
+    - Economic consulting associate combining quantitative research, data science, clear communication, and hands-on AI development.
     - Hands-on with Databricks, PySpark, SQL, Delta Tables, and Azure, alongside React/TypeScript applications, Python tools, LLM APIs, retrieval, and evaluation.
-    - Interested in research, AI product, and applied AI opportunities with ownership, technical depth, and mentorship.
+    - Interested in work that connects analytical depth, research, collaboration, and practical applications of technology.
 
 - title: Technical Skills
   type: nested_list

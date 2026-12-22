@@ -2,13 +2,13 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: From data and evaluation to tools people can use.
+description: Research, data science, and applied AI in practice.
 nav: true
 nav_order: 3
 ---
 
 <div class="project-page-intro">
-  <p>I build across the data-to-product workflow: collecting and validating inputs, testing model behavior, and designing useful interfaces. Start with a working app, a published report, or the source code below.</p>
+  <p>My projects span economic and empirical research, machine learning, applied AI tools, and research communication. They show how I frame questions, work with data, test ideas, and explain results. Explore the methods, working applications, and written outputs below.</p>
 </div>
 
 <div class="projects">

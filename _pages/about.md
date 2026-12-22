@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Charlotte | Economic research, analytical writing, and applied AI.
+subtitle: Charlotte | Analysis, research, communication, and applied AI.
 
 profile:
   align: right
@@ -18,56 +18,75 @@ social: True
 <section class="home-hero">
   <p class="eyebrow">Jiale Zhou 周嘉乐 / Charlotte</p>
   <p class="home-lede">
-    Hi, I am Jiale Zhou, and I also go by Charlotte. I work at the intersection of
-    economic research, analytical writing, and applied AI. At Charles River Associates,
-    I help turn complex data into analysis and expert-report narratives, and build tools
-    that make research workflows more reliable. I am interested in how software changes
-    the way people work, and how we can evaluate those changes with clear evidence.
+    Hi, I'm Charlotte. I bring together economic research, data science, and applied AI
+    to investigate complex questions, communicate findings, and build useful tools.
+    I am an Associate at Charles River Associates, based in the SF Bay Area.
+  </p>
+  <p>
+    My work spans Databricks data workflows, quantitative analysis, expert-report drafting,
+    and AI-assisted document review. Across work and personal projects, I enjoy following
+    a question from exploration and analysis through to something people can understand and use.
   </p>
   <div class="homepage-actions">
-    <a href="/projects/">Selected projects</a>
-    <a href="#research-writing">Research &amp; writing</a>
+    <a href="#selected-projects">Selected projects</a>
+    <a href="#how-i-work">How I work</a>
     <a href="/cv/">CV</a>
     <a href="mailto:jialezhou66@gmail.com">Contact</a>
   </div>
 </section>
 
-<section class="identity-grid">
-  <div>
-    <span>At work</span>
-    <p>At Charles River Associates, I work in antitrust economics and contribute to internal AI tools. I draft methodology and results sections of expert reports for senior review, work on merger-analysis data, and contribute to document Q&amp;A, citation auditing, and AI evaluation.</p>
-  </div>
-  <div>
-    <span>Background</span>
-    <p>I hold an M.A. in Computational Social Science with a focus on economics from the University of Chicago and am pursuing Georgia Tech's M.S. in Computer Science (OMSCS). My earlier training is in Applied Economics at CUHK, Shenzhen.</p>
-  </div>
-  <div>
-    <span>Based in SF Bay Area</span>
-    <p>I am interested in research, AI product, and applied AI opportunities with room to own problems and keep learning. My interests include enterprise software, legal technology, and tools for complex professional work.</p>
-  </div>
-</section>
-
-<section class="home-selected" id="research-writing">
-  <h2>Research &amp; writing</h2>
-  <p>I connect quantitative analysis with written explanations: what the methods establish,
-  what the evidence supports, and what remains uncertain. At CRA, I contribute initial
-  drafts of expert-report sections on methodology and findings for senior review and revision.</p>
-  <p>Outside work, AI Daily is my public experiment in source selection and research communication:
-  an AI-assisted bilingual briefing with links to original material and explicit coverage limits.
-  It complements my academic work on competition and firm innovation.</p>
-  <div class="homepage-actions">
-    <a href="https://jialecharloote.github.io/ai-daily-page/">Read AI Daily</a>
-    <a href="/projects/#work">Economic research projects</a>
+<section class="home-selected" id="how-i-work">
+  <h2>How I work</h2>
+  <div class="identity-grid identity-grid-balanced">
+    <div>
+      <h3>Analysis &amp; data science</h3>
+      <p>I build and validate data workflows with Databricks, PySpark, and SQL, and use statistical and machine-learning methods to investigate patterns. My work includes merger-analysis data, causal research, and model evaluation.</p>
+    </div>
+    <div>
+      <h3>Research</h3>
+      <p>I turn broad questions into researchable problems, connect evidence across sources, and examine assumptions. My economics background informs how I think about competition, firm behavior, and the effects of new technology.</p>
+    </div>
+    <div>
+      <h3>Communication</h3>
+      <p>I explain methods and findings through writing, visualization, and technical guidance. At CRA, I draft methodology and results sections of expert reports for senior review and revision; outside work, I publish the bilingual AI Daily briefing.</p>
+    </div>
+    <div>
+      <h3>Applied AI &amp; product thinking</h3>
+      <p>I build and test tools around practical workflows, from AI-assisted document review to a local voice-dictation app. I consider the user experience alongside model quality, reliability, and the tradeoffs involved in making a tool useful.</p>
+    </div>
   </div>
 </section>
 
 <section class="home-selected">
+  <h2>Background &amp; interests</h2>
+  <p>I hold an M.A. in Computational Social Science with a focus on economics from the
+  University of Chicago and am pursuing Georgia Tech's M.S. in Computer Science (OMSCS).
+  My undergraduate training is in Applied Economics at CUHK, Shenzhen.</p>
+  <p>I am curious about how people and organizations make decisions, and how data and AI
+  can improve the tools they use. I enjoy work that combines careful research, quantitative
+  reasoning, collaboration, and hands-on experimentation.</p>
+</section>
+
+<section class="home-selected" id="selected-projects">
   <h2>Selected projects</h2>
-  <p>Working applications and research workflows, with code and outputs you can inspect.</p>
-  <div class="home-project-grid">
-    <a href="/projects/tingxie-local-dictation/"><span>On-device AI</span><h3>Tingxie</h3><p>Chinese/English voice dictation for macOS, from speech models to an everyday application.</p><strong>Watch the demo &rarr;</strong></a>
-    <a href="/projects/ai-daily-report/"><span>Research &amp; communication</span><h3>AI Daily</h3><p>A source-linked bilingual briefing: select evidence, distinguish announcements from analysis, and make coverage limits visible.</p><strong>Explore the workflow &rarr;</strong></a>
-    <a href="/projects/finbot/"><span>Machine learning</span><h3>FinBot</h3><p>Financial-news sentiment modeling, LoRA fine-tuning, evaluation, and a Flask application.</p><strong>View the ML project &rarr;</strong></a>
+  <p>A few examples of how I connect research questions, analytical methods, communication, and working applications.</p>
+  <div class="home-project-grid home-project-grid-balanced">
+    <a href="/projects/1_project/"><span>Data science &amp; research</span><h3>Mining Mines</h3><p>Model training, evaluation, and visualization in a collaborative satellite-based mining-detection project in Eastern Congo.</p><strong>Explore the research &rarr;</strong></a>
+    <a href="/projects/tingxie-local-dictation/"><span>Applied AI &amp; user experience</span><h3>Tingxie</h3><p>A local Chinese/English dictation app for macOS, connecting speech-model evaluation with everyday interaction design.</p><strong>Watch the demo &rarr;</strong></a>
+    <a href="/projects/ai-daily-report/"><span>Research &amp; communication</span><h3>AI Daily</h3><p>An AI-assisted bilingual briefing that combines source selection, concise writing, and an automated publishing workflow.</p><strong>Read about the project &rarr;</strong></a>
+    <a href="/projects/finbot/"><span>Machine learning &amp; experimentation</span><h3>FinBot</h3><p>A collaborative financial-news project spanning data preparation, model fine-tuning, evaluation, and a Flask application.</p><strong>View the ML project &rarr;</strong></a>
+  </div>
+  <p class="home-projects-more"><a href="/projects/">Browse all projects &rarr;</a></p>
+</section>
+
+<section class="home-selected" id="research-writing">
+  <h2>Notes &amp; writing</h2>
+  <p>I write to make my thinking clearer: how a method works, what the evidence supports,
+  and what I learned from building something. My public work includes project write-ups,
+  technical notes, and AI Daily.</p>
+  <div class="homepage-actions">
+    <a href="/blog/">Read my notes</a>
+    <a href="https://jialecharloote.github.io/ai-daily-page/">Read AI Daily</a>
   </div>
 </section>
 
