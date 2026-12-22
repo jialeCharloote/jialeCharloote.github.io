@@ -2,101 +2,15 @@
 layout: home
 title: About
 permalink: /
-subtitle: Charlotte | Analysis, research, communication, and applied AI.
+description: "Charlotte Zhou — economic research, data science, communication, and applied AI. Associate at Charles River Associates, based in the SF Bay Area."
 ---
 
-<section class="intro-grid" aria-labelledby="home-name">
-  <div class="intro-copy">
-    <p class="home-kicker">Research, data &amp; applied AI</p>
-    <h1 id="home-name">Jiale Zhou <span lang="zh">周嘉乐</span></h1>
-    <p class="intro-role">Charlotte · Associate at Charles River Associates</p>
-    <p class="intro-lede">I investigate complex questions, communicate findings, and build useful tools.</p>
-    <p class="intro-detail">My work brings together economic research, data science, and applied AI — from Databricks workflows and quantitative analysis to expert-report drafting and AI-assisted document review.</p>
-    <div class="intro-actions">
-      <a class="home-primary" href="#selected-projects">Explore my work <span aria-hidden="true">↗</span></a>
-      <a href="mailto:jialezhou66@gmail.com">Email <span aria-hidden="true">↗</span></a>
-      <a href="https://www.linkedin.com/in/jiale-charlotte-zhou/">LinkedIn <span aria-hidden="true">↗</span></a>
-      <a href="/cv/">CV <span aria-hidden="true">↗</span></a>
-    </div>
-  </div>
-  <figure class="intro-portrait">
-    <div class="portrait-frame">
-      <img src="https://jialecharloote.github.io/assets/img/charlotte-linkedin.jpg" alt="Charlotte Zhou" width="600" height="600" fetchpriority="high">
-    </div>
-    <figcaption>Based in the SF Bay Area</figcaption>
-  </figure>
-</section>
+<a class="skip" href="#about">Skip to content</a>
 
-<section class="home-section" id="how-i-work" aria-labelledby="approach-title">
-  <div class="home-section-heading">
-    <div><p class="home-kicker">01 / Approach</p><h2 id="approach-title">How I work</h2></div>
-    <p>From a good question to evidence, understanding, and practical applications.</p>
-  </div>
-  <div class="strength-grid">
-    <div class="strength-card">
-      <span class="strength-index" aria-hidden="true">01</span>
-      <h3>Analysis &amp; data science</h3>
-      <p>I build and validate data workflows with Databricks, PySpark, and SQL, and use statistical and machine-learning methods to investigate patterns. My work includes merger-analysis data, causal research, and model evaluation.</p>
-    </div>
-    <div class="strength-card">
-      <span class="strength-index" aria-hidden="true">02</span>
-      <h3>Research</h3>
-      <p>I turn broad questions into researchable problems, connect evidence across sources, and examine assumptions. My economics background informs how I think about competition, firm behavior, and new technology.</p>
-    </div>
-    <div class="strength-card">
-      <span class="strength-index" aria-hidden="true">03</span>
-      <h3>Communication</h3>
-      <p>I explain methods and findings through writing, visualization, and technical guidance. At CRA, I draft methodology and results sections of expert reports for senior review; outside work, I publish the bilingual AI Daily briefing.</p>
-    </div>
-    <div class="strength-card">
-      <span class="strength-index" aria-hidden="true">04</span>
-      <h3>Applied AI &amp; product thinking</h3>
-      <p>I build and test tools around practical workflows, from AI-assisted document review to local voice dictation. I consider user experience alongside model quality, reliability, and the tradeoffs involved in making a tool useful.</p>
-    </div>
-  </div>
-</section>
-
-<section class="home-section" id="selected-projects" aria-labelledby="work-title">
-  <div class="home-section-heading">
-    <div><p class="home-kicker">02 / Selected work</p><h2 id="work-title">Ideas put into practice</h2></div>
-    <a class="home-text-link" href="/projects/">All projects <span aria-hidden="true">↗</span></a>
-  </div>
-  <div class="work-grid">
-    <a class="work-card work-sage" href="/projects/1_project/">
-      <div class="work-card-top"><span>Data science &amp; research</span><span aria-hidden="true">↗</span></div>
-      <h3>Mining Mines</h3><p>Model training, evaluation, and visualization in a collaborative satellite-based mining-detection project in Eastern Congo.</p><span class="work-detail">Geospatial data · Machine learning</span>
-    </a>
-    <a class="work-card work-lilac" href="/projects/tingxie-local-dictation/">
-      <div class="work-card-top"><span>Applied AI &amp; user experience</span><span aria-hidden="true">↗</span></div>
-      <h3>Tingxie <span lang="zh">听写</span></h3><p>A local Chinese/English dictation app for macOS, connecting speech-model evaluation with everyday interaction design.</p><span class="work-detail">Speech models · macOS application</span>
-    </a>
-    <a class="work-card work-peach" href="/projects/ai-daily-report/">
-      <div class="work-card-top"><span>Research &amp; communication</span><span aria-hidden="true">↗</span></div>
-      <h3>AI Daily</h3><p>An AI-assisted bilingual briefing combining source selection, concise writing, and an automated publishing workflow.</p><span class="work-detail">Bilingual writing · Cloud automation</span>
-    </a>
-    <a class="work-card work-blue" href="/projects/finbot/">
-      <div class="work-card-top"><span>Machine learning &amp; experimentation</span><span aria-hidden="true">↗</span></div>
-      <h3>FinBot</h3><p>A collaborative financial-news project spanning data preparation, model fine-tuning, evaluation, and a Flask application.</p><span class="work-detail">Financial text · Model evaluation</span>
-    </a>
-  </div>
-</section>
-
-<div class="home-section home-context-grid">
-  <section aria-labelledby="background-title">
-    <p class="home-kicker">03 / Background</p><h2 id="background-title">A few things about me</h2>
-    <p>I hold an M.A. in Computational Social Science, with a focus on economics, from the University of Chicago and am pursuing Georgia Tech's M.S. in Computer Science (OMSCS). My undergraduate training is in Applied Economics at CUHK, Shenzhen.</p>
-    <p>I am curious about how people and organizations make decisions, and how data and AI can improve the tools they use. Outside work, I enjoy photography, travel, cycling, badminton, and music.</p>
-  </section>
-  <section id="research-writing" aria-labelledby="writing-title">
-    <p class="home-kicker">04 / Notes &amp; writing</p><h2 id="writing-title">Thinking through writing</h2>
-    <p>I write to make my thinking clearer: how a method works, what the evidence supports, and what I learned from building something.</p>
-    <p>My public work includes project write-ups, technical notes, and AI Daily.</p>
-    <div class="home-writing-links"><a href="/blog/">Read my notes <span aria-hidden="true">↗</span></a><a href="https://jialecharloote.github.io/ai-daily-page/">Read AI Daily <span aria-hidden="true">↗</span></a></div>
-  </section>
-</div>
-
-<section class="home-connect" aria-labelledby="connect-title">
-  <div><p class="home-kicker">Keep in touch</p><h2 id="connect-title">Let's connect.</h2><p>For questions about my work, projects, or shared interests.</p></div>
-  <div class="home-contact-links"><a href="mailto:jialezhou66@gmail.com">Email <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/in/jiale-charlotte-zhou/">LinkedIn <span aria-hidden="true">↗</span></a><a href="https://github.com/jialeCharloote">GitHub <span aria-hidden="true">↗</span></a></div>
-</section>
-<p class="home-public-note">Public projects use personal, public, or synthetic examples. Employer, client, litigation, and internal work materials remain private.</p>
+<div class="site-shell"><header class="site-header"><a class="wordmark" href="#about">Charlotte Zhou</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#writing">Writing</a><a href="/cv/">CV</a></nav></header>
+<main><section id="about" class="intro"><div class="editorial-intro"><div class="bio-copy"><h1>Hi, I’m Charlotte.</h1><p class="full-name">Jiale Zhou <span lang="zh">周嘉乐</span></p><p class="bio-intro">I bring together economic research, data science, and applied AI to investigate complex questions, communicate findings, and build useful tools.</p><p class="role">I am an Associate at Charles River Associates, based in the SF Bay Area.</p><div class="contact-links"><a href="mailto:jialezhou66@gmail.com">Email</a><a href="https://www.linkedin.com/in/jiale-charlotte-zhou/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/jialeCharloote" target="_blank" rel="noopener noreferrer">GitHub</a><a href="/cv/">CV</a></div></div><figure class="portrait"><img src="/assets/img/charlotte-linkedin.jpg" alt="Charlotte Zhou" width="800" height="800" fetchpriority="high"><figcaption>Economics, data &amp; applied AI<br>Based in the SF Bay Area</figcaption></figure></div><p class="work-intro">My work spans Databricks data workflows, quantitative analysis, expert-report drafting, and AI-assisted document review. I enjoy following a question from exploration and analysis through to something people can understand and use.</p></section>
+<section class="approach" aria-labelledby="approach-heading"><h2 id="approach-heading">How I work</h2><div class="strengths"><article><h3>Analysis &amp; data science</h3><p>At CRA, I build Databricks and PySpark pipelines, reconcile source data, and validate outputs for economic analysis.</p></article><article><h3>Research</h3><p>My work connects economic questions with evidence, from merger-review analysis to model training and evaluation in the Mining Mines research project.</p></article><article><h3>Communication</h3><p>I draft methodology and results sections of expert reports for senior review, and write technical guidance for analytical teams.</p></article><article><h3>Applied AI &amp; product thinking</h3><p>I build and evaluate document-review and evidence-verification tools, using error analysis and user feedback to improve the workflow.</p></article></div></section>
+<section id="projects" aria-labelledby="projects-heading"><div class="section-heading"><h2 id="projects-heading">Selected projects</h2><a href="/projects/">All projects</a></div><div class="projects"><article class="project "><div class="project-copy"><p class="category">Data science &amp; research</p><h3><a href="/projects/1_project/">Mining Mines</a></h3><p>Model training, evaluation, and visualization in a collaborative satellite-based mining-detection project in Eastern Congo.</p></div></article><article class="project "><div class="project-copy"><p class="category">Applied AI &amp; user experience</p><h3><a href="/projects/tingxie-local-dictation/">Tingxie 听写</a></h3><p>A local Chinese/English dictation app for macOS, connecting speech-model evaluation with everyday interaction design.</p></div></article><article class="project daily-project"><figure class="daily-art"><img src="/assets/img/ai-daily-editorial.jpg" alt="An illustration from the AI Daily archive: a creator exploring an imagined digital world" loading="lazy" width="1536" height="1024"><figcaption>From the AI Daily illustration archive</figcaption></figure><div class="project-copy"><p class="category">Research &amp; communication</p><h3><a href="/projects/ai-daily-report/">AI Daily</a></h3><p>An AI-assisted bilingual briefing adapted from an open-source workflow, combining source selection, concise writing, and automated publishing.</p></div></article><article class="project "><div class="project-copy"><p class="category">Machine learning &amp; experimentation</p><h3><a href="/projects/finbot/">FinBot</a></h3><p>A collaborative financial-news project spanning data preparation, model fine-tuning, evaluation, and a Flask application.</p></div></article></div></section>
+<div class="closing-grid"><section id="writing" aria-labelledby="writing-heading"><h2 id="writing-heading">Notes &amp; writing</h2><p>I write to make my thinking clearer: how a method works, what the evidence supports, and what I learned from building something.</p><div class="writing-item"><span class="writing-type">Field notes</span><a href="/2026/07/08/what-building-a-citation-audit-tool-taught-me-about-ai-evals.html">What Building a Citation-Audit Tool Taught Me About AI Evals</a><p>On defining quality, investigating errors, and keeping people in the review loop.</p></div><div class="writing-links"><a href="/blog/">All writing</a><a href="https://jialecharloote.github.io/ai-daily-page/">Read AI Daily</a></div></section>
+<section class="background" aria-labelledby="background-heading"><h2 id="background-heading">A little more about me</h2><p>I hold an M.A. in Computational Social Science, with a focus on economics, from the University of Chicago and am pursuing Georgia Tech’s M.S. in Computer Science (OMSCS). My undergraduate training is in Applied Economics at CUHK, Shenzhen.</p><p>Outside work, I enjoy photography, travel, cycling, badminton, and music.</p></section></div></main>
+<footer><div class="footer-row"><p>Charlotte (Jiale) Zhou</p><div class="contact-links"><a href="mailto:jialezhou66@gmail.com">Email</a><a href="https://www.linkedin.com/in/jiale-charlotte-zhou/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/jialeCharloote" target="_blank" rel="noopener noreferrer">GitHub</a><a href="/cv/">CV</a></div></div><p class="privacy">Public projects use personal, public, or synthetic examples. Employer and client materials remain private.</p></footer></div>
