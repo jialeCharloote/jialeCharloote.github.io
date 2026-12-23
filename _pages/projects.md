@@ -19,13 +19,12 @@ nav_order: 3
         <div class="project-list">
           <article class="project-row" id="mining">
             <div class="project-head">
-              <h2><a href="/projects/1_project/">Mining Mines</a></h2>
+              <h2><a href="https://mining-mine.github.io/">Mining Mines</a></h2>
               <p class="project-meta">Collaborative research · Geospatial machine learning</p>
             </div>
             <div class="project-detail">
               <p>Can satellite data help identify mining activity in Eastern Congo? In this collaborative research project, I trained and compared machine-learning models, evaluated their performance, and visualized results using features from the team’s geospatial data workflow.</p>
               <div class="text-links">
-                <a href="https://mining-mine.github.io/"><span>Original team website</span><span aria-hidden="true">↗</span></a>
                 <a href="https://github.com/jialeCharloote/Mining-Mine"><span>GitHub</span><svg class="icon-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
               </div>
             </div>
