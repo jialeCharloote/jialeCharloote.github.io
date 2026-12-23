@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en' }}">
+  <head>
+    {% include metadata.liquid %}
+    <meta name="color-scheme" content="light">
+    <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..500;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+    >
+    <link rel="stylesheet" href="{{ '/assets/css/folio.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    {% if page.folio_tab == 'about' -%}
+      <link rel="stylesheet" href="{{ '/assets/css/folio-home.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+    {%- endif %}
+  </head>
+  <body
+    {% if page.folio_tab == 'about' %}
+      class="focus-home"
+    {% endif %}
+  >
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="site-frame">
+      <header class="masthead">
+        <a class="brand" href="{{ '/' | relative_url }}"><span class="brand-name">Charlotte Zhou</span></a>
+        <nav class="folio-tabs" aria-label="Main navigation">
+          <a
+            class="tab"
+            href="{{ '/' | relative_url }}"
+            {% if page.folio_tab == 'about' %}
+              aria-current="page"
+            {% endif %}
+            ><span>About</span></a
+          >
+          <a
+            class="tab"
+            href="{{ '/projects/' | relative_url }}"
+            {% if page.folio_tab == 'projects' %}
+              aria-current="page"
+            {% endif %}
+            ><span>Projects</span></a
+          >
+          <a
+            class="tab"
+            href="{{ '/writing/' | relative_url }}"
+            {% if page.folio_tab == 'writing' %}
+              aria-current="page"
+            {% endif %}
+            ><span>Writing</span></a
+          >
+          <a
+            class="tab"
+            href="{{ '/cv/' | relative_url }}"
+            {% if page.folio_tab == 'cv' %}
+              aria-current="page"
+            {% endif %}
+            ><span>CV</span></a
+          >
+        </nav>
+      </header>
+      <div class="folio-sheet">
+        {{ content }}
+        <footer class="sheet-footer">
+          <div class="footer-identity">
+            <span class="footer-name">Charlotte Zhou</span>
+            <span class="footer-sep" aria-hidden="true">·</span>
+            <span>SF Bay Area</span>
+          </div>
+          <div class="footer-links">
+            <a href="mailto:jialezhou66@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/jiale-charlotte-zhou/">LinkedIn</a>
+            <a href="https://github.com/jialeCharloote">GitHub</a>
+          </div>
+        </footer>
+      </div>
+    </div>
+    {% include scripts/analytics.liquid %}
+  </body>
+</html>

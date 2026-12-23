@@ -1,0 +1,324 @@
+/* Homepage emphasis. Shared tab navigation and other pages retain the folio styles. */
+.focus-home main {
+  padding-top: 54px;
+  padding-bottom: 48px;
+}
+.intro-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 256px;
+  gap: 48px;
+  align-items: start;
+  padding-bottom: 44px;
+}
+.intro-copy {
+  min-width: 0;
+}
+.intro-copy h1 {
+  font-size: clamp(40px, 4.7vw, 58px);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+}
+.personal-name {
+  margin: 14px 0 28px;
+  color: var(--ink-muted);
+  font-size: 14px;
+}
+.personal-name [lang="zh"] {
+  margin-left: 9px;
+}
+.intro-statement {
+  margin: 0 0 24px;
+  font-family: var(--serif);
+  font-size: 27px;
+  line-height: 1.36;
+  letter-spacing: -0.008em;
+  color: var(--ink);
+  max-width: 570px;
+}
+.intro-statement strong {
+  font-weight: 500;
+  color: var(--accent);
+}
+.current-role {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--ink-secondary);
+  margin-bottom: 13px;
+}
+.current-role a {
+  color: inherit;
+  text-decoration-color: var(--rule-strong);
+}
+.intro-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+.intro-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 14px;
+}
+.intro-photo {
+  margin: 4px 0 0;
+}
+.intro-photo .portrait-mat {
+  padding: 7px;
+}
+.work-and-writing {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  column-gap: 58px;
+  border-top: 1px solid var(--rule);
+  padding: 37px 0 38px;
+}
+.work-notes > h2 {
+  font-size: 25px;
+  margin: 0 0 24px;
+}
+.work-note {
+  margin: 0 0 21px;
+}
+.work-note h3 {
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 7px;
+}
+.work-note p {
+  font-size: 14.5px;
+  line-height: 1.72;
+  margin: 0;
+  color: var(--ink-secondary);
+  max-width: 57ch;
+}
+.work-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 14px;
+}
+.home-daily {
+  padding-left: 29px;
+  border-left: 1px solid var(--rule-soft);
+  min-width: 0;
+}
+.home-daily h2 {
+  font-size: 32px;
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+.home-daily h2 a {
+  text-decoration: none;
+  color: var(--accent);
+}
+.daily-subtitle {
+  font-size: 14px;
+  color: var(--ink-secondary);
+  margin: 0 0 17px;
+}
+.daily-preview-art {
+  margin: 0 0 15px;
+}
+.daily-preview-art a {
+  display: block;
+}
+.daily-preview-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  border-radius: 2px;
+}
+.daily-preview-art figcaption {
+  font-size: 11px;
+  line-height: 1.4;
+  margin-top: 6px;
+  color: var(--ink-muted);
+}
+.daily-description {
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0 0 9px;
+}
+.daily-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 20px;
+  align-items: center;
+}
+.daily-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  font-size: 13px;
+}
+.daily-actions .daily-read {
+  font-size: 14px;
+  font-weight: 500;
+}
+.personal-background {
+  border-top: 1px solid var(--rule-soft);
+  padding-top: 29px;
+  display: grid;
+  grid-template-columns: 210px minmax(0, 1fr);
+  gap: 32px;
+}
+.personal-background h2 {
+  font-size: 22px;
+  line-height: 1.25;
+}
+.personal-background p {
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+  margin-bottom: 12px;
+}
+.personal-background p:last-child {
+  margin-bottom: 0;
+}
+@media (max-width: 880px) {
+  .focus-home main {
+    padding-top: 40px;
+  }
+  .intro-spread {
+    grid-template-columns: minmax(0, 1fr) 200px;
+    gap: 32px;
+  }
+  .intro-copy h1 {
+    font-size: 43px;
+  }
+  .intro-statement {
+    font-size: 24px;
+  }
+  .work-and-writing {
+    grid-template-columns: minmax(0, 1fr) 250px;
+    gap: 28px;
+  }
+  .home-daily {
+    padding-left: 22px;
+  }
+  .personal-background {
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 24px;
+  }
+}
+@media (max-width: 640px) {
+  .focus-home main {
+    padding-top: 30px;
+    padding-bottom: 32px;
+  }
+  .intro-spread {
+    grid-template-columns: minmax(0, 1fr) 102px;
+    gap: 0 14px;
+    padding-bottom: 25px;
+  }
+  .intro-copy {
+    display: contents;
+  }
+  .intro-copy h1 {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 36px;
+    align-self: end;
+  }
+  .personal-name {
+    grid-column: 1;
+    grid-row: 2;
+    margin: 12px 0 0;
+    font-size: 12px;
+    align-self: start;
+  }
+  .personal-name [lang="zh"] {
+    margin-left: 4px;
+  }
+  .intro-photo {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    margin: 0;
+  }
+  .intro-photo .portrait-mat {
+    padding: 4px;
+  }
+  .intro-statement {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    font-size: 24px;
+    line-height: 1.38;
+    margin: 27px 0 20px;
+  }
+  .current-role {
+    grid-column: 1 / -1;
+    grid-row: 4;
+    font-size: 13px;
+    margin-bottom: 9px;
+  }
+  .intro-links {
+    grid-column: 1 / -1;
+    grid-row: 5;
+    gap: 24px;
+  }
+  .work-and-writing {
+    grid-template-columns: 1fr;
+    padding-top: 28px;
+    padding-bottom: 30px;
+    gap: 30px;
+  }
+  .work-notes > h2 {
+    font-size: 24px;
+    margin-bottom: 21px;
+  }
+  .work-note {
+    margin-bottom: 20px;
+  }
+  .work-note p {
+    font-size: 14.5px;
+  }
+  .home-daily {
+    grid-row: 1;
+    border-left: none;
+    padding: 0;
+  }
+  .work-notes {
+    border-top: 1px solid var(--rule-soft);
+    padding-top: 28px;
+  }
+  .home-daily h2 {
+    font-size: 31px;
+  }
+  .daily-preview-art {
+    max-width: 360px;
+  }
+  .daily-description {
+    font-size: 14.5px;
+  }
+  .daily-actions {
+    gap: 0 24px;
+  }
+  .personal-background {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding-top: 27px;
+  }
+  .personal-background h2 {
+    font-size: 22px;
+  }
+}
+@media (max-width: 360px) {
+  .intro-spread {
+    grid-template-columns: minmax(0, 1fr) 84px;
+    column-gap: 12px;
+  }
+  .intro-copy h1 {
+    font-size: 31px;
+  }
+  .intro-statement {
+    font-size: 22px;
+  }
+  .personal-name {
+    font-size: 11.5px;
+  }
+}

@@ -7,8 +7,18 @@ category: work
 status: "Collaborative research prototype"
 stack: "Landsat · PySpark · random forests · geospatial ML"
 github: https://github.com/jialeCharloote/Mining-Mine
+img: /assets/img/mine_5.9487789185563_-1.916576954470561.jpg
 related_publications: false
 ---
+
+## Original team website
+
+The [original Mining Mine team website](https://mining-mine.github.io/) includes satellite-image examples, an overview of the approach, and benchmark visualizations. It presents the team's Ghana work; the Eastern Congo research described below is documented in the linked repository.
+
+<figure>
+  <img src="/assets/img/mine_5.9487789185563_-1.916576954470561.jpg" alt="Satellite view of mining activity from the original Mining Mines project portfolio" style="display:block;width:100%;max-width:720px;height:auto;margin:auto" loading="lazy">
+  <figcaption>Satellite imagery from the original project portfolio. More examples and visualizations are available on the team website.</figcaption>
+</figure>
 
 ## The problem
 
