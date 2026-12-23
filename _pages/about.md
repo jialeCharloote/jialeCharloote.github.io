@@ -23,15 +23,16 @@ description: "Charlotte Zhou — economic research, data science, communication,
             <h2 id="work-heading">Selected work</h2>
             <div class="work-note">
               <h3>Research &amp; data science</h3>
-              <p>Economic analysis and Databricks/PySpark pipelines at CRA; model training, evaluation, and visualization in <a href="/projects/#mining">Mining Mines</a>, a collaborative satellite-imagery project.</p>
+              <p>At CRA, I work on economic analysis and data pipelines in Databricks and PySpark. In <a href="/projects/#mining">Mining Mines</a>, I worked with a team to train and evaluate models using satellite data.</p>
             </div>
             <div class="work-note">
               <h3>Writing &amp; communication</h3>
-              <p>Turning quantitative methods and findings into expert-report drafts for senior review, and writing technical guidance for analytical teams.</p>
+              <p>I draft the methods and results sections of expert reports for senior review, and write technical guidance for colleagues.</p>
             </div>
             <div class="work-note">
               <h3>Applied AI &amp; useful tools</h3>
-              <p>Building document-review and citation-checking tools, evaluating their outputs, and using consultant feedback to improve how the tools work.</p>
+              <p>I work on document-review and citation-checking tools, testing where they go wrong. Feedback from consultants helps guide the improvements.</p>
+              <a class="work-essay-link" href="/2026/07/08/what-building-a-citation-audit-tool-taught-me-about-ai-evals.html">What building a citation-audit tool taught me about AI evals <span aria-hidden="true">↗</span></a>
             </div>
             <a class="work-link" href="/projects/">Explore projects</a>
           </section>
@@ -43,7 +44,7 @@ description: "Charlotte Zhou — economic research, data science, communication,
               <a href="/writing/#ai-daily" aria-label="About AI Daily"><img src="/assets/img/ai-daily-editorial.jpg" alt="An illustration from the AI Daily archive" width="1536" height="1024" loading="lazy"></a>
               <figcaption>From the AI Daily archive</figcaption>
             </figure>
-            <p class="daily-description">An AI-assisted briefing in English and Chinese, combining source selection, concise summaries, and automated publishing. Adapted from an open-source workflow, with links back to the original sources.</p>
+            <p class="daily-description">Short AI-assisted summaries in English and Chinese, with links to the original sources. I adapted an open-source workflow to collect, filter, and publish each edition.</p>
             <div class="daily-actions"><a class="daily-read" href="https://jialecharloote.github.io/ai-daily-page/">Read AI Daily <span aria-hidden="true">↗</span></a><a href="/writing/">More writing</a></div>
           </section>
         </div>

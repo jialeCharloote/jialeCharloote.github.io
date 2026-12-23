@@ -479,6 +479,12 @@ a:hover .icon-arrow {
   color: var(--accent);
 }
 
+.project-external {
+  font-family: var(--sans);
+  font-size: 0.65em;
+  color: var(--accent);
+}
+
 .project-head .zh {
   font-family: "Songti SC", "STSong", "Noto Serif SC", var(--serif);
   font-size: 0.88em;
@@ -507,6 +513,11 @@ a:hover .icon-arrow {
   color: var(--ink-body);
   max-width: 56ch;
   margin-bottom: 12px;
+}
+
+.project-detail .project-source-note {
+  font-size: 13px;
+  color: var(--ink-muted);
 }
 
 .text-links {
@@ -964,18 +975,19 @@ a:hover .icon-arrow {
   }
 
   .project-row {
-    grid-template-columns: 220px minmax(0, 1fr);
-    gap: 10px 20px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
     padding: 26px 14px;
     margin: 0 -14px;
   }
 
-  .project-head {
-    grid-column: 2;
+  .project-head,
+  .project-detail {
+    grid-column: 1;
   }
 
-  .project-detail {
-    grid-column: 2;
+  .project-detail p {
+    max-width: 65ch;
   }
 
   .daily-feature {
